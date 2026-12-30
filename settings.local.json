@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:\\\\Users\\\\amitr\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\" -c \"import tkinter; print\\('tkinter OK'\\)\")",
+      "Bash(\"C:\\\\Users\\\\amitr\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\" test_campaign.py)",
+      "Bash(PYTHONIOENCODING=utf-8 \"C:\\\\Users\\\\amitr\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\" test_campaign.py)",
+      "Bash(python3 -)",
+      "Read(//c/Users/amitr/AppData/Local/Programs/Python/Python312/**)",
+      "Bash(\"/c/Program Files/WindowsApps/Microsoft.DesktopAppInstaller_1.30.320.0_x64__8wekyb3d8bbwe/AppInstallerPythonRedirector.exe\" -c \"print\\('test'\\)\")",
+      "Bash(\"/c/Python312/python.exe\" -c \"print\\('hello'\\)\")",
+      "Bash(PYTHONIOENCODING=utf-8 \"C:/Users/amitr/AppData/Local/Programs/Python/Python312/python.exe\" test_campaign.py)",
+      "Bash(\"C:/Users/amitr/AppData/Local/Programs/Python/Python312/python.exe\" test_campaign.py)"
+    ]
+  }
+}
